@@ -17,3 +17,6 @@ Dieses Repository ist das Semesterprojekt in Konfigurationsmanagement. Es dient 
 ## Weiterentwickeln
 
 Die offenen Aufgaben stehen in [ISSUES.md](ISSUES.md).
+## Über dieses Projekt
+
+Hier steht ein kurzer Text über das Projekt.
